@@ -60,7 +60,7 @@ const Hero = () => {
             <div className="glass-badge badge-left">
               <div className="badge-icon-wrapper"><Code2 size={20} /></div>
               <div className="badge-text">
-                <span className="badge-value">3+</span>
+                <span className="badge-value">2+</span>
                 <span className="badge-label">Years Exp.</span>
               </div>
             </div>
